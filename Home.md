@@ -3,7 +3,7 @@ Welcome to the Operation_Grand_Menage wiki!
 Fin du sprint #1 Vendredi 3 Septembre 2017
 
 # To-do List
-- [x] Créer ébauche du premier niveau (centre-ville)
+- [ ] Créer ébauche du premier niveau (centre-ville)
 - [ ] Chercher un asset pour deux personnages
 - [ ] Implémenter le système de visé par la souris
 - [ ] Implémenter les déplacement par les touches du clavier
