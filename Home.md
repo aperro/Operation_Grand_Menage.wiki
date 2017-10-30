@@ -1,7 +1,7 @@
 Welcome to the Operation_Grand_Menage wiki!
 
 
-# To-do ist
+# To-do List
 - [ ] Créer ébauche du premier niveau (centre-ville)
 - [ ] Chercher un asset pour un personnage
 - [ ] Implémenter le système de visé par la souris
